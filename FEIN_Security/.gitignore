@@ -1,0 +1,36 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Local configuration and key material
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.der
+*.crt
+*.cer
+*.jks
+*.p8
+id_rsa*
+id_ed25519*
+private_key*
+credentials*
+secrets*
+
+# Temporary files and archives
+*.tmp
+*.bak
+*.log
+*.swp
+*~
+*.zip
+*.7z
+*.tar
+*.gz
+*.rar
